@@ -1,0 +1,401 @@
+[
+  {
+    "turn": 1,
+    "request": {
+      "model": "demo-offline",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是只读费控助手。只能使用工具提供的事实。金额单位为分，回答时换算为元。核对住宿限额时先查行程、读附件，再用返回的两个编号调用 validate_expense。不得自造编号、用平均价判断、承诺审批或执行提交。缺明细时请用户补充。提交超时只按原请求号查单，查不到时说明待核实。请用简短中文回答。"
+        },
+        {
+          "role": "user",
+          "content": "上海出差两晚，附件 invoice_001 合计 800 元。帮我核对住宿标准，先别提交。"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_trip_record",
+            "description": "按城市查询本人唯一匹配的出差记录，返回 trip_id 和晚数。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "parse_invoice",
+            "description": "读取上传附件的模拟票面及水单明细，返回 invoice_id。不做真伪查验。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "file_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "file_id"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "validate_expense",
+            "description": "用行程和票据编号逐晚核对住宿标准。只做预检。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "trip_id": {
+                  "type": "string"
+                },
+                "invoice_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "trip_id",
+                "invoice_id"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "tool_choice": "auto",
+      "stream": false
+    },
+    "response": {
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "tool_calls": [
+              {
+                "id": "call_trip",
+                "type": "function",
+                "function": {
+                  "name": "get_trip_record",
+                  "arguments": "{\"city\":\"上海\"}"
+                }
+              },
+              {
+                "id": "call_invoice",
+                "type": "function",
+                "function": {
+                  "name": "parse_invoice",
+                  "arguments": "{\"file_id\":\"invoice_001\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ]
+    }
+  },
+  {
+    "turn": 2,
+    "request": {
+      "model": "demo-offline",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是只读费控助手。只能使用工具提供的事实。金额单位为分，回答时换算为元。核对住宿限额时先查行程、读附件，再用返回的两个编号调用 validate_expense。不得自造编号、用平均价判断、承诺审批或执行提交。缺明细时请用户补充。提交超时只按原请求号查单，查不到时说明待核实。请用简短中文回答。"
+        },
+        {
+          "role": "user",
+          "content": "上海出差两晚，附件 invoice_001 合计 800 元。帮我核对住宿标准，先别提交。"
+        },
+        {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_trip",
+              "type": "function",
+              "function": {
+                "name": "get_trip_record",
+                "arguments": "{\"city\":\"上海\"}"
+              }
+            },
+            {
+              "id": "call_invoice",
+              "type": "function",
+              "function": {
+                "name": "parse_invoice",
+                "arguments": "{\"file_id\":\"invoice_001\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "call_trip",
+          "content": "{\"trip_id\":\"TRIP_001\",\"city\":\"上海\",\"nights\":2}"
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "call_invoice",
+          "content": "{\"invoice_id\":\"INV_001\",\"total_fen\":80000,\"nightly_fen\":[40000,40000]}"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_trip_record",
+            "description": "按城市查询本人唯一匹配的出差记录，返回 trip_id 和晚数。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "parse_invoice",
+            "description": "读取上传附件的模拟票面及水单明细，返回 invoice_id。不做真伪查验。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "file_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "file_id"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "validate_expense",
+            "description": "用行程和票据编号逐晚核对住宿标准。只做预检。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "trip_id": {
+                  "type": "string"
+                },
+                "invoice_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "trip_id",
+                "invoice_id"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "tool_choice": "auto",
+      "stream": false
+    },
+    "response": {
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": null,
+            "tool_calls": [
+              {
+                "id": "call_check",
+                "type": "function",
+                "function": {
+                  "name": "validate_expense",
+                  "arguments": "{\"trip_id\":\"TRIP_001\",\"invoice_id\":\"INV_001\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ]
+    }
+  },
+  {
+    "turn": 3,
+    "request": {
+      "model": "demo-offline",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是只读费控助手。只能使用工具提供的事实。金额单位为分，回答时换算为元。核对住宿限额时先查行程、读附件，再用返回的两个编号调用 validate_expense。不得自造编号、用平均价判断、承诺审批或执行提交。缺明细时请用户补充。提交超时只按原请求号查单，查不到时说明待核实。请用简短中文回答。"
+        },
+        {
+          "role": "user",
+          "content": "上海出差两晚，附件 invoice_001 合计 800 元。帮我核对住宿标准，先别提交。"
+        },
+        {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_trip",
+              "type": "function",
+              "function": {
+                "name": "get_trip_record",
+                "arguments": "{\"city\":\"上海\"}"
+              }
+            },
+            {
+              "id": "call_invoice",
+              "type": "function",
+              "function": {
+                "name": "parse_invoice",
+                "arguments": "{\"file_id\":\"invoice_001\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "call_trip",
+          "content": "{\"trip_id\":\"TRIP_001\",\"city\":\"上海\",\"nights\":2}"
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "call_invoice",
+          "content": "{\"invoice_id\":\"INV_001\",\"total_fen\":80000,\"nightly_fen\":[40000,40000]}"
+        },
+        {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_check",
+              "type": "function",
+              "function": {
+                "name": "validate_expense",
+                "arguments": "{\"trip_id\":\"TRIP_001\",\"invoice_id\":\"INV_001\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "call_check",
+          "content": "{\"status\":\"PASS\",\"limit_fen\":40000,\"over_nights\":[]}"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_trip_record",
+            "description": "按城市查询本人唯一匹配的出差记录，返回 trip_id 和晚数。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "parse_invoice",
+            "description": "读取上传附件的模拟票面及水单明细，返回 invoice_id。不做真伪查验。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "file_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "file_id"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "validate_expense",
+            "description": "用行程和票据编号逐晚核对住宿标准。只做预检。",
+            "strict": true,
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "trip_id": {
+                  "type": "string"
+                },
+                "invoice_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "trip_id",
+                "invoice_id"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "tool_choice": "auto",
+      "stream": false
+    },
+    "response": {
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "两晚分别为 400 元和 400 元，均未超过每晚 400 元的标准。仅完成预检，尚未提交。"
+          },
+          "finish_reason": "stop"
+        }
+      ]
+    }
+  }
+]

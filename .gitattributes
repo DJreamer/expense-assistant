@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.pdf binary
+
+# eval/evaluate.py checks these files against the original SHA-256 manifest.
+labs/eval/data/** -text whitespace=cr-at-eol
+labs/eval/live/** -text whitespace=cr-at-eol
+labs/eval/score.py -text
+labs/eval/evidence.py -text
+labs/eval/ranking.py -text

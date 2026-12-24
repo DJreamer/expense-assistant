@@ -1,0 +1,14 @@
+{
+  "data/cases.csv": "fecb08d18a72e4e54e18048891d79c7462054849c720179a79154e6293ef14b2",
+  "data/facts.json": "c210bbaed2224492d48de1e5e7764418e08ac9847425ac84c9f2355e0b4991e8",
+  "data/chunks.json": "a14d8adddad1a44f372b69593022684321dc26aeea790b148189b17509cc55ad",
+  "evidence.py": "be9c7ec7de8019e58dc4e160d2ce922858144fa47624d6afe301693c8cb8bc0b",
+  "ranking.py": "bad3b423ece7e1f142a46d241fa04788b1d624b91441e6220fe1dfb938ed78ae",
+  "score.py": "33b1b9e856ca2c024bf8c2977f092f68468421d365684c53b3e9a093ed8ae7ae",
+  "live/retrieval.mjs": "2bf6d43f8c1e423ec840e54337da8eaf4a13c7590c8fe3927896c4245afef7b6",
+  "live/encode.py": "5a621eaf0c6be88ef7981871089a83eb83ac4d5e0b1d722db4e2b3d5b798549f",
+  "live/dense.sql": "13503ef834e9a8d0eddf8e527f9e1465b385bd2824267a7586ff05d41e7bf8fb",
+  "live/lexical.sql": "18ce2bcff0f108efcc45ea7f855c1d3fe8bc644753c0c6603a77c49bb1fefb49",
+  "live/schema.sql": "416674d693aee5e23629bdb14ad8da9432cea095b7e64a220a30d086f44c92a1",
+  "live/data/features.json": "35ae962f6aeefeb6edbc29ca126eea8b2fedc03736b80e5bd9007f7d5c15fb64"
+}

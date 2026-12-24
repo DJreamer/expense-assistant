@@ -1,0 +1,39 @@
+# Local settings, credentials and development tools
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Local databases, logs and exports
+var/
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.zip
+*.docx
+uploads/
+**/recomputed/
+
+# Runtime dependencies and model weights
+node_modules/
+models/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin

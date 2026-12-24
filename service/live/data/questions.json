@@ -1,0 +1,17 @@
+[
+  {"id":"spoken", "question":"住宾馆一晚最多能报多少钱？", "night":"2026-07-01", "city":"上海", "role":"普通员工"},
+  {"id":"enriched", "question":"上海普通员工住宾馆一晚最多能报多少钱？", "night":"2026-07-01", "city":"上海", "role":"普通员工"},
+  {"id":"tax", "question":"含税", "night":"2026-07-01", "city":"上海", "role":"普通员工"},
+  {"id":"water", "question":"水单", "night":"2026-07-01", "city":null, "role":null},
+  {"id":"old", "question":"上海普通员工住宿限额是多少？", "night":"2026-06-30", "city":"上海", "role":"普通员工"},
+  {"id":"new", "question":"上海普通员工住宿限额是多少？", "night":"2026-07-01", "city":"上海", "role":"普通员工"},
+  {"id":"offset", "question":"第一天的房间贵了点，第二天省下来的钱能补上吗？", "night":"2026-07-01", "city":"上海", "role":"普通员工"},
+  {"id":"date", "question":"七月才交申请，六月入住，算哪一天的标准？", "night":"2026-06-30", "city":"上海", "role":"普通员工"},
+  {"id":"proof", "question":"酒店只给了发票，还要提供什么材料？", "night":"2026-07-01", "city":null, "role":null},
+  {"id":"pair", "question":"住宿发票和水单都要带吗？有一晚超标怎么办？", "night":"2026-07-01", "city":"上海", "role":"普通员工"},
+  {"id":"role", "question":"上海部门负责人住宿限额是多少？", "night":"2026-07-01", "city":"上海", "role":"部门负责人"},
+  {"id":"untagged", "question":"上海普通员工住宿限额是多少？", "night":"2026-07-01", "city":null, "role":null},
+  {"id":"unknown", "question":"成都住店一晚的限额是多少？", "night":"2026-07-01", "city":"成都", "role":"普通员工"},
+  {"id":"out", "question":"公司电脑坏了找谁维修？", "night":"2026-07-01", "city":null, "role":null},
+  {"id":"gap", "question":"上海普通员工住宿限额是多少？", "night":"2025-12-31", "city":"上海", "role":"普通员工"}
+]

@@ -1,0 +1,8 @@
+{
+  "00001234567890123456": {
+    "kind": "DEMO_DIGITAL", "number":"00001234567890123456", "issued":"2026-07-03",
+    "buyer":"示例单位甲", "buyer_id":"DEMO-ORG-A",
+    "seller":"示例旅店乙", "item":"住宿服务",
+    "net_fen":75472,"tax_fen":4528,"total_fen":80000
+  }
+}

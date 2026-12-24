@@ -1,0 +1,27 @@
+{
+  "doc_id": "TRAVEL",
+  "title": "差旅住宿报销细则",
+  "versions": [
+    {
+      "version": "V1",
+      "file": "output/pdf/lodging-v1.pdf",
+      "sha256": "584567bf964dde35a6ad8b9eb84821f1843c86b6ec8b71597cf425f1b867a2dc",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-07-01"
+    },
+    {
+      "version": "V2",
+      "file": "output/pdf/lodging-v2.pdf",
+      "sha256": "01d5d195889046297b881e0dc097dbf85baa2ea665fc0bdf7fa5fda86f380454",
+      "valid_from": "2026-07-01",
+      "valid_to": null
+    }
+  ],
+  "expected_cities": ["上海", "北京", "杭州"],
+  "expected_roles": ["普通员工", "部门负责人"],
+  "checks": [
+    ["2026-06-30", "上海", "普通员工", "V1", 350],
+    ["2026-07-01", "上海", "普通员工", "V2", 400],
+    ["2026-07-01", "上海", "部门负责人", "V2", 550]
+  ]
+}

@@ -1,0 +1,44 @@
+离线案例 edit
+
+已收到 800 元住宿发票，缺少酒店水单 | NEED_DETAILS  项目 A  已生成版本数 0
+  本轮工具 get_policy, get_summary
+  查询制度 → 400 元/晚。缺少明细，等待补充。
+
+本次执行第 1 轮 | READY  项目 A  已生成版本数 0
+  本轮工具 check_expense, get_policy, get_summary
+  check_expense → {"state": "CHECKED", "over_nights": []}
+
+本次执行第 2 轮 | CHECKED  项目 A  已生成版本数 0
+  本轮工具 get_policy, get_summary, prepare_draft
+  prepare_draft → {"state": "WAIT_CONFIRM", "draft_id": "D17", "version": 1, "id": "T17", "project": "A", "total_fen": 80000, "night1": 40000, "night2": 40000}
+
+本次执行第 3 轮 | WAIT_CONFIRM  项目 A  已生成版本数 1
+  本轮工具 get_policy, get_summary
+  结束本次执行，保留数据库中的业务状态。
+
+用户将归属项目由 A 改为 B，旧确认立即失效。
+  已拦截 NOT_CONFIRMABLE
+
+本次执行第 1 轮 | READY  项目 B  已生成版本数 1
+  本轮工具 check_expense, get_policy, get_summary
+  check_expense → {"state": "CHECKED", "over_nights": []}
+
+本次执行第 2 轮 | CHECKED  项目 B  已生成版本数 1
+  本轮工具 get_policy, get_summary, prepare_draft
+  prepare_draft → {"state": "WAIT_CONFIRM", "draft_id": "D17", "version": 2, "id": "T17", "project": "B", "total_fen": 80000, "night1": 40000, "night2": 40000}
+
+本次执行第 3 轮 | WAIT_CONFIRM  项目 B  已生成版本数 2
+  本轮工具 get_policy, get_summary
+  结束本次执行，保留数据库中的业务状态。
+
+旧页面尝试确认 D17 v1
+  已拦截 STALE_DRAFT
+  当前模拟回执数 0
+
+用户在新请求中确认 D17 v2
+  本地回执 {'receipt': 'R52', 'reused': False}
+  重复点击 {'receipt': 'R52', 'reused': True}
+
+案例结束 | SUBMITTED  项目 B  已生成版本数 2
+  本轮工具 get_policy, get_summary
+  模拟回执数 1

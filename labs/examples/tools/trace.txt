@@ -1,0 +1,37 @@
+离线案例 lost
+  READY → check_expense → CHECKED
+     c1 check_expense ATTEMPT_1
+     c1 check_expense OK
+  回填 c1 {"state": "CHECKED", "over_nights": []}
+  CHECKED → prepare_draft → WAIT_CONFIRM
+     c2 prepare_draft ATTEMPT_1
+     c2 prepare_draft OK
+  回填 c2 {"draft_id": "D17", "version": 1}
+  WAIT_CONFIRM → request_confirmation → WAIT_CONFIRM
+     c3 request_confirmation ATTEMPT_1
+     c3 request_confirmation OK
+  返回确认卡，模型本轮结束 {'draft_id': 'D17', 'version': 1, 'project': 'A', 'total_fen': 80000}
+  此时财务端单据数 0
+  用户点击确认 {'state': 'RECONCILING', 'request_id': 'E7:T17:D17:v1:submit', 'receipt': None}
+  确认后财务端单据数 1
+  重建对象后按原请求号查单 {'state': 'SUBMITTED', 'request_id': 'E7:T17:D17:v1:submit', 'receipt': 'R1'}
+  最终状态 SUBMITTED | 财务端单据数 1
+
+离线案例 before
+  READY → check_expense → CHECKED
+     c1 check_expense ATTEMPT_1
+     c1 check_expense OK
+  回填 c1 {"state": "CHECKED", "over_nights": []}
+  CHECKED → prepare_draft → WAIT_CONFIRM
+     c2 prepare_draft ATTEMPT_1
+     c2 prepare_draft OK
+  回填 c2 {"draft_id": "D17", "version": 1}
+  WAIT_CONFIRM → request_confirmation → WAIT_CONFIRM
+     c3 request_confirmation ATTEMPT_1
+     c3 request_confirmation OK
+  返回确认卡，模型本轮结束 {'draft_id': 'D17', 'version': 1, 'project': 'A', 'total_fen': 80000}
+  此时财务端单据数 0
+  用户点击确认 {'state': 'RECONCILING', 'request_id': 'E7:T17:D17:v1:submit', 'receipt': None}
+  确认后财务端单据数 0
+  重建对象后按原请求号查单 {'state': 'RECONCILING', 'request_id': 'E7:T17:D17:v1:submit', 'receipt': None}
+  最终状态 RECONCILING | 财务端单据数 0

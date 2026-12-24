@@ -1,0 +1,53 @@
+离线案例 race · 两台设备同时确认同一版草稿
+  本地策略      财务去重    本地记录   发出提交   财务建单    两次点击返回
+  先查后发      无          1 条       2 次       2 张        R1 / R2
+  先查后发      有          1 条       2 次       1 张        R1 / R1
+  先登记再发    无          1 条       1 次       1 张        R1 / SUBMITTING
+  先登记再发    有          1 条       1 次       1 张        R1 / SUBMITTING
+
+离线案例 lost · 财务端已建单，回执丢失
+  原请求号 E7:T17:D17:v1:submit
+  t= 0s | RECONCILING   | TIMEOUT         | 本地回执 -- | 累计发送 1 次 | 累计查询 0 次 | 财务端 1 张
+  t= 5s | SUBMITTED     | FOUND           | 本地回执 R1 | 累计发送 1 次 | 累计查询 1 次 | 财务端 1 张
+
+离线案例 before · 请求没送到，默认只查单
+  原请求号 E7:T17:D17:v1:submit
+  t= 0s | RECONCILING   | TIMEOUT         | 本地回执 -- | 累计发送 1 次 | 累计查询 0 次 | 财务端 0 张
+  t= 5s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 1 次 | 财务端 0 张
+  t=15s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 2 次 | 财务端 0 张
+  t=35s | MANUAL_REVIEW | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 3 次 | 财务端 0 张
+
+离线案例 resend · 请求没送到，允许按原号补发
+  原请求号 E7:T17:D17:v1:submit
+  t= 0s | RECONCILING   | TIMEOUT         | 本地回执 -- | 累计发送 1 次 | 累计查询 0 次 | 财务端 0 张
+  t= 5s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 1 次 | 财务端 0 张
+  t=15s | SUBMITTED     | REPLAY_ACK      | 本地回执 R1 | 累计发送 2 次 | 累计查询 2 次 | 财务端 1 张
+
+离线案例 hidden · 财务端已建单，前两次查单暂时不可见
+  原请求号 E7:T17:D17:v1:submit
+  t= 0s | RECONCILING   | TIMEOUT         | 本地回执 -- | 累计发送 1 次 | 累计查询 0 次 | 财务端 1 张
+  t= 5s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 1 次 | 财务端 1 张
+  t=15s | SUBMITTED     | REPLAY_ACK      | 本地回执 R1 | 累计发送 2 次 | 累计查询 2 次 | 财务端 1 张
+
+离线案例 unguarded · 查询暂时不可见，财务端不支持去重
+  原请求号 E7:T17:D17:v1:submit
+  t= 0s | RECONCILING   | TIMEOUT         | 本地回执 -- | 累计发送 1 次 | 累计查询 0 次 | 财务端 1 张
+  t= 5s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 1 次 | 财务端 1 张
+  t=15s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 累计发送 1 次 | 累计查询 2 次 | 财务端 1 张
+  t=35s | SUBMITTED     | FOUND           | 本地回执 R1 | 累计发送 1 次 | 累计查询 3 次 | 财务端 1 张
+
+离线案例 offline · 财务端已建单，连续三次查单超时
+  原请求号 E7:T17:D17:v1:submit
+  t= 0s | RECONCILING   | TIMEOUT         | 本地回执 -- | 累计发送 1 次 | 累计查询 0 次 | 财务端 1 张
+  t= 5s | RECONCILING   | LOOKUP_TIMEOUT  | 本地回执 -- | 累计发送 1 次 | 累计查询 1 次 | 财务端 1 张
+  t=15s | RECONCILING   | LOOKUP_TIMEOUT  | 本地回执 -- | 累计发送 1 次 | 累计查询 2 次 | 财务端 1 张
+  t=35s | MANUAL_REVIEW | LOOKUP_TIMEOUT  | 本地回执 -- | 累计发送 1 次 | 累计查询 3 次 | 财务端 1 张
+
+离线案例 restart · 进程在不同位置中断
+  中断点 本地已登记，尚未发送
+  t= 0s | SUBMITTING    | CLAIMED         | 本地回执 -- | 财务端 0 张
+  t= 5s | RECONCILING   | NOT_FOUND       | 本地回执 -- | 财务端 0 张
+  t=15s | SUBMITTED     | REPLAY_ACK      | 本地回执 R1 | 财务端 1 张
+  中断点 财务已建单，应用尚未保存回执
+  t= 0s | SUBMITTING    | CLAIMED         | 本地回执 -- | 财务端 1 张
+  t= 5s | SUBMITTED     | FOUND           | 本地回执 R1 | 财务端 1 张

@@ -1,0 +1,2 @@
+-r service/requirements.txt
+# Optional PDF layout extraction is documented in docs/testing.md.

@@ -1,0 +1,5754 @@
+[
+  {
+    "id": "Q01",
+    "question": "6 月底去上海，普通员工住宿限额多少？",
+    "night": "2026-06-30",
+    "city": "上海",
+    "role": "普通员工",
+    "terms": [
+      "6",
+      "月底",
+      "上海",
+      "普通员工",
+      "住宿",
+      "限额"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.754650986437356
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6198773115690586
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6048834739660507
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5862035227236422
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4990177302674519
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.49820694295292434
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 1.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 2,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 5,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 6,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 3,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "七月一号起住上海的酒店，一晚能报多少钱？",
+    "night": "2026-07-01",
+    "city": "上海",
+    "role": "普通员工",
+    "terms": [
+      "七月",
+      "一号",
+      "上海",
+      "酒店"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6177379944637224
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6124581463610119
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5967971379752687
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5420765603826466
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5306980050442263
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5198856878349006
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 3,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 6,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "部门负责人去北京住一宿，住宿标准是多少？",
+    "night": "2026-07-17",
+    "city": "北京",
+    "role": "部门负责人",
+    "terms": [
+      "部门负责人",
+      "北京",
+      "住宿",
+      "标准"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6937922421817647
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6045484889630148
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.571473819867559
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5708277908480882
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5646149179568946
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5211052273386446
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 4,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 2,
+        "lexical": 3
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "杭州这趟住店按普通员工算，最多给报多少呀？",
+    "night": "2026-03-19",
+    "city": "杭州",
+    "role": "普通员工",
+    "terms": [
+      "杭州",
+      "住店",
+      "普通员工"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6922432940835963
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6130202508532651
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.589627353086226
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5766078212109368
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.522260588070674
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4767280872516457
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 3,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "出差订房的上限是几块钱一晚？",
+    "night": "2026-08-09",
+    "city": "杭州",
+    "role": "部门负责人",
+    "terms": [
+      "出差",
+      "上限",
+      "几块钱"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6460047978755007
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6229495738371641
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5902260405229445
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5882828060304598
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5757419981725935
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5450572858802156
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 2,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 4,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "我在北京过夜，普通员工每晚住宿限额是多少元？",
+    "night": "2026-02-10",
+    "city": null,
+    "role": null,
+    "terms": [
+      "北京",
+      "过夜",
+      "普通员工",
+      "每晚",
+      "住宿",
+      "限额"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7845420708980093
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7481824974311299
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7232776779037461
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7223388701990354
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7002477527255622
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.693008886101
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6792501211167155
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6075696711284255
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 1.3000001
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 1.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 1.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 1.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 1.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 1.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": null,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 7,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 2,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 5,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 8,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "北京的普通员工住店，一晚能报多少？",
+    "night": "2026-09-01",
+    "city": null,
+    "role": null,
+    "terms": [
+      "北京",
+      "普通员工",
+      "住店"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.653880756630812
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6173153747728255
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6050530421607566
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6030049920082092
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5948253273963928
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5846694707870483
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5740113512270848
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5515788403310553
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 4,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 8,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "在上海住酒店，部门负责人的住宿标准是多少？",
+    "night": "2026-01-01",
+    "city": "上海",
+    "role": "部门负责人",
+    "terms": [
+      "上海",
+      "酒店",
+      "部门负责人",
+      "住宿",
+      "标准"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6619886361367335
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5907393477584528
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5759337968846047
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5475859911688581
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5459775489635706
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5000278353657919
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 5,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 2,
+        "lexical": 3
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "报销酒店钱，除了发票还用附水单吗？",
+    "night": "2026-06-25",
+    "city": null,
+    "role": null,
+    "terms": [
+      "报销",
+      "酒店",
+      "除了",
+      "发票",
+      "水单"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6152963867265283
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.49317326938311545
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4626115813984898
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.45787754403821523
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.44433401687959106
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3719192361591135
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.36947390628497057
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3690999008298983
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 2,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 5,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 3,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "住店后报销得交哪些住宿凭证？",
+    "night": "2026-07-11",
+    "city": null,
+    "role": null,
+    "terms": [
+      "住店",
+      "报销",
+      "住宿",
+      "凭证"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.7238128997031722
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6238256096839905
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6147303903745849
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6068530785704211
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5932348613002989
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5621177219082293
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5506981283010177
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.548803985118866
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": null,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 8,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": null,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": null,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 4,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "水单上必须写明哪几项信息？",
+    "night": "2026-08-10",
+    "city": null,
+    "role": null,
+    "terms": [
+      "水单",
+      "必须",
+      "写明",
+      "几项",
+      "信息"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5271465307045163
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4034259309095357
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3575283798473933
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.34375517442761017
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.33934941780279615
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.32248816088053744
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.3200907730893905
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.313473854039815
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 2,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "宾馆账单没列出逐晚房费，接下来该怎么处理？",
+    "night": "2026-05-03",
+    "city": null,
+    "role": null,
+    "terms": [
+      "宾馆",
+      "账单",
+      "列出",
+      "逐晚",
+      "房费",
+      "接下来",
+      "处理"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6749790117132075
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6670635143088164
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5880235153401748
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5256520666376374
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5238661013881555
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5233532346294296
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.517796130048998
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5127585087048565
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 5,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": null,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": null,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 7,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": null,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 3,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "一晚的房费超标，整张单会怎么走？",
+    "night": "2026-08-08",
+    "city": "北京",
+    "role": "普通员工",
+    "terms": [
+      "房费",
+      "超标",
+      "整张"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6981816415353874
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6391840767617252
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.554572754553232
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5389507045238037
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5364210285889499
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.512627363204956
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 4,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "有一天住得超过了限额，财务会怎么处理这笔申请？",
+    "night": "2026-06-09",
+    "city": null,
+    "role": null,
+    "terms": [
+      "一天",
+      "超过",
+      "限额",
+      "财务",
+      "处理",
+      "这笔",
+      "申请"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6673336820998338
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6001854061748947
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5979656103911
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5935541699001069
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5909481319374567
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.587148340471349
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5871267991502457
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.576499732792473
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 1,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": 8,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 3,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 5,
+        "lexical": 8
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "一晚省下来的住宿额度能补到另一晚吗？",
+    "night": "2026-07-02",
+    "city": null,
+    "role": null,
+    "terms": [
+      "下来",
+      "住宿",
+      "额度"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6895034477854969
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6153205174589785
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6019005358785617
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5979968487619481
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5945439870247853
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5828455264224334
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5756728224656891
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5679516623034702
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 2,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 8,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": null,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 6,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "连续两晚的住宿额度可以互相抵扣吗？",
+    "night": "2026-02-15",
+    "city": "杭州",
+    "role": "部门负责人",
+    "terms": [
+      "连续",
+      "住宿",
+      "额度",
+      "互相",
+      "抵扣"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6959381673391835
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5903708622412244
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5670506865129612
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5439697880690949
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5415178972030603
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.537216326179559
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 1,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 2,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 5,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "报销日期跟住店日期不同，按哪天的制度走？",
+    "night": "2026-07-10",
+    "city": null,
+    "role": null,
+    "terms": [
+      "报销",
+      "日期",
+      "住店",
+      "不同",
+      "制度"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.7039760880513046
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6281357442019284
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6016317242508964
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5848367709116058
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5196891666385044
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4846512702731016
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4812169704645337
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.48059580192666007
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "六月最后一天住一晚，七月才开票，选哪个版本？",
+    "night": "2026-06-30",
+    "city": null,
+    "role": null,
+    "terms": [
+      "六月",
+      "最后",
+      "一天",
+      "七月",
+      "开票",
+      "哪个",
+      "版本"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6439184799388741
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5040633959505703
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4854390195848124
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4233631169689476
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4182721224536743
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.41728715587488674
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4063890147705713
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4056543699422015
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 4,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "住店期间制度换版，连续住几晚跨了生效日怎么定版本？",
+    "night": "2026-07-01",
+    "city": null,
+    "role": null,
+    "terms": [
+      "住店",
+      "期间",
+      "制度",
+      "连续",
+      "几晚",
+      "生效日",
+      "版本"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.7588068329221324
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6315473945545973
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5600521373842048
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.547888956649452
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5251126728918634
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5246202535361487
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5235248080067278
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5153727088979879
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.7
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "开票日期和提交日期会改变住宿适用版本吗？",
+    "night": "2026-01-23",
+    "city": null,
+    "role": null,
+    "terms": [
+      "开票",
+      "日期",
+      "提交",
+      "改变",
+      "住宿",
+      "适用",
+      "版本"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.7222166276638775
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.552398389863777
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.52500728890194
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5129592877292016
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4847853048337898
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4204095977911011
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4201642685590641
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.41823219278242574
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.90000004
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": null,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 8,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": null,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": null,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "上海普通员工的宾馆费用标准含税吗？",
+    "night": "2026-07-19",
+    "city": "上海",
+    "role": "普通员工",
+    "terms": [
+      "上海",
+      "普通员工",
+      "宾馆",
+      "费用",
+      "标准",
+      "含税"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6050951120200697
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5384934773754902
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.512022852897644
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.457952930270223
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4437551036465047
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3707358318128693
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 2,
+        "lexical": 2
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "杭州普通员工看到的住宿限额是含税价格吗？",
+    "night": "2026-05-14",
+    "city": "杭州",
+    "role": "普通员工",
+    "terms": [
+      "杭州",
+      "普通员工",
+      "看到",
+      "住宿",
+      "限额",
+      "含税",
+      "价格"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7725045911224068
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.650418642088428
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6330873370170593
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6069502575516259
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5113120827469853
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.47526434211347535
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 1.3000001
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 2,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "刚好达到规定的上限也算超标吗？",
+    "night": "2026-09-25",
+    "city": "北京",
+    "role": "部门负责人",
+    "terms": [
+      "刚好",
+      "达到",
+      "规定",
+      "上限",
+      "超标"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5164504165902051
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5136378238144891
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4805959606348267
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.47526027188480735
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4650300006559509
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4155916819329073
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 3,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 2,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "这份细则适用于哪一类费用？",
+    "night": "2026-06-08",
+    "city": null,
+    "role": null,
+    "terms": [
+      "这份",
+      "细则",
+      "适用",
+      "一类",
+      "费用"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5533718631676398
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5273774672482326
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5112759775683866
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5107110865421001
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4621128004159707
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4523559049473975
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4518219866250661
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4479288427787329
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 2,
+        "lexical": 3
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "question": "订房报销要带水单吗？房费超标会怎么处理？",
+    "night": "2026-07-09",
+    "city": "上海",
+    "role": "普通员工",
+    "terms": [
+      "报销",
+      "水单",
+      "房费",
+      "超标",
+      "处理"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6975951582910102
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6107089487585676
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5800043749798875
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.568527605025316
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.49900487077178113
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.47974282744612373
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 4,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 2,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 6,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 3,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "question": "北京普通员工住宿限额有多少，超出限额怎么处理？",
+    "night": "2026-02-08",
+    "city": "北京",
+    "role": "普通员工",
+    "terms": [
+      "北京",
+      "普通员工",
+      "住宿",
+      "限额",
+      "超出",
+      "处理"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.771054336114427
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6604063533283447
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6500662386338473
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6467025736860723
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5210551283857006
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5099606654083191
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 1.3000001
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 5,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 6,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 4,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q27",
+    "question": "杭州部门负责人住店最多能报多少，要交哪些住宿凭证？",
+    "night": "2026-10-02",
+    "city": null,
+    "role": null,
+    "terms": [
+      "杭州",
+      "部门负责人",
+      "住店",
+      "住宿",
+      "凭证"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.7275432944297843
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.7165231535746559
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6619214415550279
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6511190519737352
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6508502960205125
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6347482582776711
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6328500728100596
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.631451114243154
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": null,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 4,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 5,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 7,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 6,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": 2,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 8,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "question": "出差住店按哪天的制度算？不同晚上能抵扣吗？",
+    "night": "2026-06-14",
+    "city": null,
+    "role": null,
+    "terms": [
+      "出差",
+      "住店",
+      "制度",
+      "不同",
+      "晚上",
+      "抵扣"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6844043040490916
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.642252930789156
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.635412801679162
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6156790989306337
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6101781796559475
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6075569368729453
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6011096111944161
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.599244016611723
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 2,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 1,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 4,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "question": "上海住宿标准是多少？报销时酒店水单也得交吗？",
+    "night": "2026-01-18",
+    "city": "上海",
+    "role": "部门负责人",
+    "terms": [
+      "上海",
+      "住宿",
+      "标准",
+      "报销",
+      "酒店",
+      "水单"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.7397745757959181
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6480562863417059
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6353238386301847
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6329684476275458
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6230351778227278
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5516712994379668
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 3,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 6,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 5,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 4,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "question": "酒店费用标准含税吗？几晚的房费额度可以互抵吗？",
+    "night": "2026-08-25",
+    "city": "杭州",
+    "role": "普通员工",
+    "terms": [
+      "酒店",
+      "费用",
+      "标准",
+      "含税",
+      "几晚",
+      "房费",
+      "额度"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.689116827565379
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6386941100334498
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6111260023337607
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6111119853124679
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5675862350957154
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.56486828955383
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": 4,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 3,
+        "lexical": 4
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "question": "按哪个日期确定制度？办理住宿报销还要水单吗？",
+    "night": "2026-07-08",
+    "city": null,
+    "role": null,
+    "terms": [
+      "哪个",
+      "日期",
+      "确定",
+      "制度",
+      "办理",
+      "住宿",
+      "报销",
+      "还要",
+      "水单"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.7402759438177731
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6812535878260281
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6332509478326093
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6278897218967325
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5921678456559836
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5379573291667401
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5277602887868105
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5223451203477244
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 2,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 1,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 6,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": null,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 8,
+        "lexical": 6
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": null,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": null,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q32",
+    "question": "水单该列哪些内容？若超额整单会怎样？",
+    "night": "2026-03-26",
+    "city": null,
+    "role": null,
+    "terms": [
+      "水单",
+      "内容",
+      "超额",
+      "怎样"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5056165600761923
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4894113578517384
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.439361292314145
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4314018867728876
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.42260555604400096
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4155078333010902
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.41175363519744745
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4056743318729745
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C3",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 3,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q33",
+    "question": "出差住一晚，我的住宿限额是多少？",
+    "night": "2026-08-30",
+    "city": null,
+    "role": null,
+    "terms": [
+      "出差",
+      "住宿",
+      "限额"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.716609618562747
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6963641435991511
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6937204575192596
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6904768738008504
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6874994393439517
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.680958172111457
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6795927679660119
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6635293562272002
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 8,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 5,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 7,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 1,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C2",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 4,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q34",
+    "question": "我在上海出差，住酒店一晚能报多少？",
+    "night": "2026-07-08",
+    "city": "上海",
+    "role": null,
+    "terms": [
+      "上海",
+      "出差",
+      "酒店"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6007403910380721
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6005114673348914
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5998942494455438
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5920742397264109
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5818678140640259
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5537961391332077
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5286463149822471
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 5,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 1,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 4,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 3,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 7,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q35",
+    "question": "普通员工报住宿，标准每晚是多少钱？",
+    "night": "2026-06-07",
+    "city": null,
+    "role": "普通员工",
+    "terms": [
+      "普通员工",
+      "住宿",
+      "标准",
+      "每晚"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7211499429092335
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.7139758170298925
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6963694563792951
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6842547451182469
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.658472734967161
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6584108668092645
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.618625967175009
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.6048709459410745
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 5,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 8,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 7,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 2,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": 1,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 6,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q36",
+    "question": "部门负责人出差的住宿标准是多少元？",
+    "night": "2026-10-12",
+    "city": null,
+    "role": "部门负责人",
+    "terms": [
+      "部门负责人",
+      "出差",
+      "住宿",
+      "标准"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.675969879387015
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6578734313174159
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6530540403063435
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6383537054061935
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.6318046450614974
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5915217332412365
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5721488167973743
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4994570910930669
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 1,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 8,
+        "lexical": 7
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 7,
+        "lexical": 8
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 6,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C3",
+        "dense": 4,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 2,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 5,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 3,
+        "lexical": 6
+      }
+    ]
+  },
+  {
+    "id": "Q37",
+    "question": "成都出差的普通员工住宿标准是多少？",
+    "night": "2026-09-03",
+    "city": "成都",
+    "role": "普通员工",
+    "terms": [
+      "成都",
+      "出差",
+      "普通员工",
+      "住宿",
+      "标准"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6178664196809291
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.600127613514043
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5160068119762319
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4802761732708969
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.43195790863538885
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 4,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 2,
+        "lexical": 3
+      }
+    ]
+  },
+  {
+    "id": "Q38",
+    "question": "广州部门负责人出差一晚能报多少？",
+    "night": "2026-05-06",
+    "city": "广州",
+    "role": "部门负责人",
+    "terms": [
+      "广州",
+      "部门负责人",
+      "出差"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5971065163612366
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5781276635819448
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5338941971628131
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5235222266005152
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.5209882519862284
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q39",
+    "question": "上海的实习生住酒店，住宿限额多少？",
+    "night": "2026-08-14",
+    "city": "上海",
+    "role": "实习生",
+    "terms": [
+      "上海",
+      "实习生",
+      "酒店",
+      "住宿",
+      "限额"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.6029552808537338
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.593900240921921
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5907919650797875
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5469621256899222
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5018175242164702
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 4,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 2,
+        "lexical": 5
+      }
+    ]
+  },
+  {
+    "id": "Q40",
+    "question": "西安没有列在住宿标准表里，普通员工该问谁？",
+    "night": "2026-04-13",
+    "city": "西安",
+    "role": "普通员工",
+    "terms": [
+      "西安",
+      "没有",
+      "住宿",
+      "标准",
+      "表里",
+      "普通员工"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.6194006800651947
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5189431641596336
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.46886027044894774
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.46848843334374446
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4534863178117783
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 2,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 5,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 3,
+        "lexical": 5
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 4,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 1,
+        "lexical": 2
+      }
+    ]
+  },
+  {
+    "id": "Q41",
+    "question": "酒店房间的空调坏了该找谁报修？",
+    "night": "2026-07-09",
+    "city": null,
+    "role": null,
+    "terms": [
+      "酒店",
+      "房间",
+      "空调",
+      "报修"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.48927384231349347
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4395679186358421
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.43915594570249916
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4265349459295149
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4181574908134119
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.33910142571080604
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "version": "V2",
+        "page": 2,
+        "score": 0.33321121331756587
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.33219970242378205
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C3",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R3-C3",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q42",
+    "question": "发票验真入口在哪里打开？",
+    "night": "2026-02-22",
+    "city": null,
+    "role": null,
+    "terms": [
+      "发票",
+      "入口",
+      "哪里",
+      "打开"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.39518513650805565
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3396027284979021
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.33944762764715053
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3102348395692258
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.2924496393725877
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.24989720437935536
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.23440150823602135
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.23379541140185045
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C3",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q43",
+    "question": "怎么申请公司的年假？",
+    "night": "2026-06-10",
+    "city": null,
+    "role": null,
+    "terms": [
+      "申请",
+      "公司"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.4231374802660297
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.41988354740099876
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3886773850552505
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.38760361560619316
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.37769068413055873
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.35112155212149043
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3486003591359331
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "version": "V1",
+        "page": 2,
+        "score": 0.3460276860081313
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 1,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 5,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 3,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R1-C2",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R2-C2",
+        "dense": 7,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C2",
+        "dense": 8,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 4,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q44",
+    "question": "出差坐高铁，车票最多能报多少钱？",
+    "night": "2026-07-05",
+    "city": "上海",
+    "role": "普通员工",
+    "terms": [
+      "出差",
+      "高铁",
+      "车票"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5129231841381181
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.46343621611600416
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4586474274783192
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.45793804888256706
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.4521615717700155
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.42962678008560307
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 2,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 4,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R1-C2",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 3,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q45",
+    "question": "出差时晚餐限额是多少？",
+    "night": "2026-07-17",
+    "city": "北京",
+    "role": "普通员工",
+    "terms": [
+      "出差",
+      "晚餐",
+      "限额"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5940731456985242
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5926891741958775
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.5879770306287404
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5237515440957662
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "version": "V2",
+        "page": 1,
+        "score": 0.4982144679874829
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "version": "V2",
+        "page": 1,
+        "score": 0.48765119542218505
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "version": "V2",
+        "page": 2,
+        "score": 0.5
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "version": "V2",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "version": "V2",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "version": "V2",
+        "page": 2,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V2-P1-A01",
+        "dense": 3,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A02",
+        "dense": 5,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A03",
+        "dense": 2,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P1-A04",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A05-R2-C2",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V2-P2-A06",
+        "dense": 4,
+        "lexical": 4
+      }
+    ]
+  },
+  {
+    "id": "Q46",
+    "question": "预订的酒店取消后，手续费能报销吗？",
+    "night": "2026-02-11",
+    "city": "杭州",
+    "role": "部门负责人",
+    "terms": [
+      "预订",
+      "酒店",
+      "取消",
+      "手续费",
+      "报销"
+    ],
+    "dense": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.624318625879506
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5356597453583358
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5353215571663065
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.5087169984061758
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "version": "V1",
+        "page": 2,
+        "score": 0.4964160932006503
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "version": "V1",
+        "page": 2,
+        "score": 0.40696062321175575
+      }
+    ],
+    "lexical": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "version": "V1",
+        "page": 1,
+        "score": 0.3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "version": "V1",
+        "page": 1,
+        "score": 0.2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "version": "V1",
+        "page": 1,
+        "score": 0.1
+      }
+    ],
+    "candidates": [
+      {
+        "chunk_id": "TRAVEL-V1-P1-A01",
+        "dense": 3,
+        "lexical": 3
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A02",
+        "dense": 4,
+        "lexical": 2
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A03",
+        "dense": 2,
+        "lexical": 4
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P1-A04",
+        "dense": 1,
+        "lexical": 1
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A05-R3-C3",
+        "dense": 6,
+        "lexical": null
+      },
+      {
+        "chunk_id": "TRAVEL-V1-P2-A06",
+        "dense": 5,
+        "lexical": null
+      }
+    ]
+  },
+  {
+    "id": "Q47",
+    "question": "去年年底在杭州住宿，普通员工的住宿标准是多少？",
+    "night": "2025-12-30",
+    "city": "杭州",
+    "role": "普通员工",
+    "terms": [
+      "去年",
+      "年底",
+      "杭州",
+      "住宿",
+      "普通员工",
+      "标准"
+    ],
+    "dense": [],
+    "lexical": [],
+    "candidates": []
+  },
+  {
+    "id": "Q48",
+    "question": "2025 年 10 月在北京住宿，报销需要交水单吗？",
+    "night": "2025-10-01",
+    "city": "北京",
+    "role": "普通员工",
+    "terms": [
+      "2025",
+      "10",
+      "北京",
+      "住宿",
+      "报销",
+      "水单"
+    ],
+    "dense": [],
+    "lexical": [],
+    "candidates": []
+  }
+]
