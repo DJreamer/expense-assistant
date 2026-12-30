@@ -8,6 +8,10 @@
 
 [快速回顾](docs/review.md) · [架构与工具调用](docs/architecture.md) · [提交防重](docs/submission.md) · [制度检索](docs/knowledge.md) · [测试与复现](docs/testing.md)
 
+**企业场景设计**　[项目需求说明书 v0.2](docs/requirements.md)　[可编辑 Word 版](docs/requirements-v0.2.docx)　[整体模块架构](docs/module-architecture.md)
+
+本页的上海案例使用本地演示规则。需求稿中的杭州案例用于说明企业微信办单、提交前预审和 OA 审批的目标流程。
+
 ![待确认的 800 元住宿报销，旁边显示执行记录，下方显示制度原文和来源](service/proof/preview.png)
 
 ## 先跑一次
