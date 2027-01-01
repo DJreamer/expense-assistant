@@ -1,0 +1,11 @@
+{% set states={'PARSING':'解析中','REVIEW':'待审核','APPROVED':'索引中','READY':'待发布','PUBLISHED':'已发布','SUPERSEDED':'已替换','REJECTED':'已驳回'} %}
+<div id="ledger" {% if docs|selectattr('status','in',['RUNNING','PENDING'])|list %}hx-get="/list" hx-trigger="every 4s" hx-swap="outerHTML"{% endif %}>
+<div class="stats"><div><span>当前发布批次</span><strong>{{ 'R' ~ active if active else '尚未发布' }}</strong></div><div><span>待审核快照</span><strong>{{ pending }}</strong></div><div><span>已发布快照</span><strong>{{ count }}</strong></div></div>
+<section class="panel"><div class="row"><h2>制度与补充通知</h2><input id="filter" placeholder="搜索名称、版本或编号" aria-label="搜索名称、版本或编号"></div>
+<div class="scroll"><table><thead><tr><th>名称 / 编号</th><th>类型</th><th>生效日期</th><th>篇幅</th><th>收录</th><th>处理状态</th><th></th></tr></thead>
+<tbody>{% for d in docs %}<tr><td><a href="/review/{{d.id}}">{{d.title}}</a><small>{{d.code}}　　 {{d.version}}　 #{{d.id}}</small></td>
+<td>{{ '完整制度' if d.kind=='BASE' else '补充通知' }}</td><td>{{d.starts}}</td><td>{{d.pages}} 页</td><td>{{d.selected}} 条</td><td>
+<span class="pill {{ 'failed' if d.status=='FAILED' else d.state }}">{{ '任务失败' if d.status=='FAILED' else states[d.state] }}</span>{% if d.stop_from %}<small>{{d.stop_from}} 起停用</small>{% endif %}</td>
+<td><a href="/review/{{d.id}}">{{ '去核对' if d.state=='REVIEW' else '查看' }} →</a></td></tr>
+{% else %}<tr><td colspan="7" class="empty">暂无制度。上传首份 PDF 后，可在这里查看进度、核对条款。</td></tr>{% endfor %}</tbody></table></div></section>
+</div>

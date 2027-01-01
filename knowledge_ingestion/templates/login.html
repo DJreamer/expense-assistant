@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="login panel"><small>制度知识库</small><h1>登录工作台</h1>
+<p>请使用分配给你的本地访问口令。</p>
+<form action="/login" method="post"><label>访问口令<input type="password" name="token" required autocomplete="current-password"></label>
+{% if error %}<p class="warning">{{ error }}</p>{% endif %}
+<button class="primary">登录</button></form></section>
+{% endblock %}

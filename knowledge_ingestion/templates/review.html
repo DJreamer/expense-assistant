@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{s.title}}{% endblock %}
+{% block content %}
+<a href="/">← 制度管理</a>
+<div class="row"><div><h1>{{s.title}}</h1><p>{{s.code}}　{{s.version}}　快照 #{{s.id}}　{{s.starts}} 起　{{ '全体员工' if s.scope=='*' else s.scope }}</p></div><button id="reload">刷新</button></div>
+<div id="review" data-id="{{s.id}}">
+<section class="panel controls"><div class="row"><strong id="state">正在加载…</strong><div class="bar" id="actions"></div></div>
+<div id="notes"></div><div id="carry"></div>
+<details><summary>处理进度与审核记录</summary><div id="history"></div></details>
+</section>
+<div class="working">
+<section class="panel paper">
+<div class="row"><h2>制度原件</h2><div class="bar"><button id="back">‹</button><span id="page"></span><button id="next">›</button></div></div>
+<div id="sources" class="bar"></div>
+<div id="paper"><img id="pdf" alt="原始制度页"><div id="mark" hidden></div></div>
+</section>
+<section class="panel editor">
+<div class="row"><h2>核对条目</h2><span id="total"></span></div>
+<div class="bar"><select id="mode" aria-label="筛选"><option value="all">全部条目</option><option value="issue">待处理</option><option value="in">已收录</option><option value="out">已排除</option><option value="std">结构化标准</option></select><input id="find" placeholder="搜索条款、城市、金额" aria-label="搜索条款"></div>
+<div id="choices"></div>
+<form id="item" hidden>
+<small id="locator"></small><p id="issue" class="warning" hidden></p>
+<div id="hint" hidden></div>
+<fieldset id="fields">
+<label class="inline"><input type="checkbox" id="included">收录到制度库</label>
+<label>整理后的内容<textarea rows="4" id="body" required></textarea></label>
+<small id="bodyHelp" hidden>此条为结构化标准。请修改下方字段，保存时系统会同步更新标准描述。</small>
+<div class="bar tags">{% for tag in tags %}<label class="inline"><input type="checkbox" value="{{tag}}">{{{'GENERAL':'通用','TRAVEL':'差旅','HOTEL':'住宿','TRAIN':'火车','FLIGHT':'飞机','MEAL_ALLOWANCE':'用餐补助','LOCAL_TRANSPORT':'市内交通'}[tag]}}</label>{% endfor %}</div>
+<div id="spec"></div>
+<div id="change" hidden>
+<label>变更方式<select id="operation"><option value="">请选择</option><option value="ADD">新增</option><option value="REPLACE">替换</option><option value="REPEAL">废止</option></select></label>
+<label>原条款<select id="target"></select></label><p id="before"></p>
+<label>到期处理<select id="expiry"><option value="">长期有效</option><option value="RESTORE">到期恢复</option><option value="END">到期终止</option></select></label>
+</div>
+<details><summary>关联条款与例外</summary><div id="links"></div><button type="button" id="addLink">添加关联</button></details>
+<label id="reasonLabel">审核意见或修正原因<input id="reason" required></label>
+<button class="primary" id="save">确认并保存本条</button></fieldset></form>
+</section></div></div>
+<dialog id="confirm"><h2 id="confirmTitle"></h2><form id="confirmForm"><p id="confirmText"></p>
+<label id="dateLabel">停用起始日<input type="date" id="stopday"></label>
+<label>操作说明<input id="opreason" required></label><div class="bar"><button class="primary">确认</button><button type="button" id="close">取消</button></div></form></dialog>
+<dialog id="details"><div class="row"><h2>发布预览</h2><button id="hide">关闭</button></div><div id="result"></div></dialog>
+{% endblock %}

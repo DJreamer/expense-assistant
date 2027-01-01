@@ -37,3 +37,8 @@ models/
 *.pt
 *.pth
 *.bin
+
+# Local M07 identity and policy originals
+access.json
+originals/
+.ruff_cache/
