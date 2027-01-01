@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}查询依据{% endblock %}
+{% block content %}
+<h1>查询依据</h1><p>当前批次 {{ 'R' ~ active if active else '尚未发布' }}　按费用发生日查看已发布的制度。以下条件用于试查标准。</p>
+<section class="panel"><form id="query">
+<div class="fields"><label>费用发生日<input required type="date" name="day" value="{{today}}"></label>
+<label>费用类型<select name="fee"><option value="HOTEL">住宿费</option><option value="TRAIN">火车费</option><option value="FLIGHT">飞机费</option><option value="LOCAL_TRANSPORT">市内交通费</option><option value="MEAL_ALLOWANCE">用餐补助</option></select></label>
+<label>职级或职级组<input name="grade" placeholder="例如 其他、M4"></label><label>城市<input name="city" placeholder="例如 杭州"></label><button class="primary">查询标准</button></div>
+<div class="bar"><input name="q" placeholder="按关键词或语义找原文，例如 住宿水单" aria-label="检索原文"><button type="button" id="keyword">关键词检索</button><button type="button" id="semantic">语义检索</button></div>
+</form></section>
+<section class="panel" id="output">请选择日期和费用类型，或直接检索条款。</section>
+{% endblock %}

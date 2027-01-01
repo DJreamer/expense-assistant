@@ -117,6 +117,7 @@ M09 下设住宿、火车、飞机、市内交通、用餐补助五类检查，�
 | M03、M04 | [主服务工具循环](../service/runtime.py)和[独立 Function Calling 实验](../labs/examples/loop/README.md)。主服务由网页显式选择意图。 |
 | M05、M10、M11、M12 | [任务、确认和对账](../service/ledger.py)、[模拟财务库](../service/storage.py)及[防重案例](submission.md)。 |
 | M06、M09 | [材料解析](../service/documents.py)和[住宿预检](../service/checks.py)。其他费用类型需要补充对应检查。 |
-| M07、M08 | [制度入库实验](../labs/examples/ingestion/README.md)、[制度查询](../service/policy.py)和[检索与引用说明](knowledge.md)。 |
+| M07 | [可运行的制度管理后台和查询接口](../knowledge_ingestion/README.md)、[需求](m07-requirements.md)和[技术设计](m07-architecture.md)。采用独立的 PostgreSQL 数据库和本地目录。 |
+| M08 | 原有[制度入库实验](../labs/examples/ingestion/README.md)、[制度查询](../service/policy.py)和[检索与引用说明](knowledge.md)。主服务尚未切换到 M07。 |
 
 运行现有原型可从[项目首页](../README.md)开始，验证步骤见[测试与复现](testing.md)。

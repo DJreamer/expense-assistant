@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}制度管理{% endblock %}
+{% block content %}
+<div class="row"><div><h1>制度管理</h1><p>整理差旅规定、核对原文并发布生效标准。</p></div>
+<button class="primary" id="new">＋ 上传制度</button></div>
+{% include "list.html" %}
+<dialog id="upload"><div class="row"><h2>登记制度文件</h2><button class="link" id="cancel">关闭</button></div>
+<form id="register">
+<label class="file">原始文件 · 文本型 PDF，最大 20 MiB<input name="file" type="file" accept="application/pdf" required></label>
+<div class="two"><label>类型<select name="kind"><option value="BASE">完整制度</option><option value="SUPPLEMENT">补充通知</option></select></label>
+<label>适用范围<input name="scope" required value="*" placeholder="全员 * 或组织编号"></label></div>
+<label id="base" hidden>关联的基础制度<select name="base_id"><option value="">请选择基础版本</option>{% for d in docs if d.kind=='BASE' and d.state=='PUBLISHED' %}<option value="{{d.vid}}">{{d.title}} / {{d.version}} ({{d.starts}})</option>{% endfor %}</select></label>
+<label>制度名称<input name="title" required maxlength="120"></label>
+<div class="two"><label>制度编号<input name="code" required placeholder="例如 FIN-001"></label><label>版本号<input name="version" required placeholder="例如 V1.0"></label>
+<label>生效日期<input name="starts" type="date" required></label><label>失效日期（当天起不适用）<input name="ends" type="date"></label></div>
+<label class="inline"><input type="checkbox" name="reuse">确认复用已登记的相同原件</label>
+<p class="warning" id="upload-error" hidden></p><button class="primary">提交处理</button>
+</form></dialog>
+{% endblock %}

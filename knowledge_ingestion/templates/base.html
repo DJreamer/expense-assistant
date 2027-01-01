@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}制度库{% endblock %} / 差旅费控助手</title>
+<link rel="stylesheet" href="/static/ui.css">
+<script defer src="/static/vendor/htmx-2.0.8.min.js"></script>
+<script defer src="/static/ui.js"></script>
+</head>
+<body>
+<header><nav><a class="logo" href="{{ '/' if user and user.role=='admin' else '/lookup' }}"><svg width="29" height="29" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#06665a"/><path d="M8 9h16M8 15h9M8 21h5M17 21l3 3 6-8" stroke="white" stroke-width="2.4" stroke-linecap="round"/></svg>差旅费控助手</a>
+{% if user %}{% if user.role=='admin' %}<a href="/" class="{{'active' if request.url.path!='/lookup'}}">制度管理</a>{% endif %}<a class="{{'active' if request.url.path=='/lookup'}}" href="/lookup">查询依据</a><span class="grow"></span><span class="identity">{{ user.name }}</span><form method="post" action="/logout"><button class="link">退出</button></form>{% endif %}
+</nav></header>
+<div id="message" role="status" hidden></div>
+<main>{% block content %}{% endblock %}</main>
+</body></html>

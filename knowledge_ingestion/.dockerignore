@@ -1,0 +1,12 @@
+*
+!*.py
+!alembic.ini
+!requirements.txt
+!migrations/
+!migrations/**
+!static/
+!static/**
+!templates/
+!templates/**
+**/__pycache__/
+**/*.pyc

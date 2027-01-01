@@ -1,5 +1,7 @@
 # 测试与故障复现
 
+本文覆盖原有服务与实验。M07 的 PDF 解析、PostgreSQL 发布事务、权限和批量查询测试单独运行，见[制度知识库验证说明](../knowledge_ingestion/README.md#运行测试)。
+
 [项目首页](../README.md) · [快速回顾](review.md) · [提交时序](submission.md) · [制度检索](knowledge.md)
 
 ## 一次跑完
