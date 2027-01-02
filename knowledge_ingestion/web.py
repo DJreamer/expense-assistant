@@ -364,6 +364,14 @@ def create_app(db=None, auth=None):
     def health():
         with db.connect() as conn:
             current(conn)
+        if hasattr(app.state, "policy"):
+            return {
+                "ok": True,
+                "policy_reader": "available",
+                "optional_generation": "configured"
+                if app.state.policy.settings.llm_url
+                else "disabled",
+            }
         return {"ok": True}
 
     return app

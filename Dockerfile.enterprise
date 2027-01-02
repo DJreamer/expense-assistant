@@ -1,0 +1,11 @@
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY knowledge_ingestion/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+RUN groupadd -g 10001 policy && useradd --create-home -u 10001 -g policy policy && mkdir /data && chown policy:policy /data
+COPY knowledge_ingestion/ knowledge_ingestion/
+COPY policy_retrieval/ policy_retrieval/
+COPY app/ app/
+USER policy
+CMD ["python","-m","uvicorn","app.main:create_app","--factory","--host","0.0.0.0","--port","8000"]

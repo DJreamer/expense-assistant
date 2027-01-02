@@ -16,6 +16,10 @@
 
 用独立的 PostgreSQL 环境导入 PDF，核对同为 550 元的两个表格单元格，发布模拟补充通知，再查杭州跨月两晚适用的 550 元和 600 元标准。原有上海案例仍可单独运行。
 
+**M08 制度检索与问答**　[启动联合应用](policy_retrieval/README.md) · [需求](docs/m08-requirements.md) · [架构](docs/m08-architecture.md) · [五类费用必要制度依据清单](docs/m08-evidence-checklist.md) · [回归评测](policy_retrieval/evaluation/protocol.md)
+
+在 M07 发布制度后，试问“杭州酒店一晚多少钱，退房还要水单吗”，再问“如果是 M4 呢”。调试页展示分项回答和原文出处。预审接口逐笔检查依据是否齐全，费用试算与合规结论留给 M09。当前使用模拟身份，企业微信与 OA 尚未接入此模块。
+
 ![待确认的 800 元住宿报销，旁边显示执行记录，下方显示制度原文和来源](service/proof/preview.png)
 
 ## 先跑一次
