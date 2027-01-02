@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制度问答 · 差旅费控助手</title>
+<link rel="stylesheet" href="/static/ui.css">
+<script defer src="/policy/console.js"></script>
+<style>
+body{background:#f4f6f4;color:#172e2a;font-family:"Microsoft Yahei",sans-serif}
+main,nav{max-width:1080px;margin:auto}nav{display:flex;align-items:center;gap:24px;padding:20px}
+nav strong{margin-right:auto}section,aside{padding:26px;border-radius:16px;background:white;border:1px solid #dae4df}
+.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr);gap:20px}
+h1{font-size:26px;margin:16px 0}h2{font-size:16px;margin:0 0 16px}
+small,summary{color:#546b63}summary{cursor:pointer}article{padding:16px 0;border-top:1px solid #e0e8e4}
+article p,pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+pre{background:#f4f8f6;color:#243c34;padding:12px;max-height:420px;overflow:auto;font-size:12px}
+a{color:#06665a}textarea,select{width:100%;border:1px solid #c9dbd5;border-radius:8px;padding:12px;margin:7px 0 16px}
+button{cursor:pointer;padding:10px 18px;border-radius:8px;background:#096957;color:white}
+button.alt{background:#e9f3ef;color:#165648;border:none;margin:4px 3px 4px 0}
+#turns:empty{display:none}#turns{max-height:510px;overflow:auto;margin:14px 0 20px}#state{display:block;margin:10px 0}
+@media(max-width:740px){.layout{display:flex;flex-direction:column}aside{order:-1}nav{gap:10px}}
+</style>
+</head><body><nav><strong>差旅费控助手</strong><a href="/">制度管理</a><a href="/lookup">查询依据</a></nav>
+<main><small>M08　/　仅供开发测试</small><h1>制度问答</h1>
+<div class="layout"><section><h2>查询已发布制度</h2>
+<div id="examples">{% for label in ['杭州住宿上限是多少？','退房要水单吗？','如果是 M4 呢？','什么条件可以乘坐飞机？'] %}
+<button class="alt" type="button">{{ label }}</button>{% endfor %}</div>
+<div id="turns" aria-live="polite"></div>
+<form id="ask"><textarea id="question" rows="3" required maxlength="2000" aria-label="制度问题" placeholder="输入问题，或选择上面的示例"></textarea>
+<button id="send">查询制度</button> <button type="button" class="alt" id="clear">新对话</button><small id="state" role="status"></small></form>
+</section><aside><h2>模拟员工</h2>
+<label>职级<select id="profile">{% for key,grade in profiles.items() %}<option value="{{ key }}">{{grade}}</option>{% endfor %}</select></label>
+<label>业务日期<select id="clock"><option>2026-06-26</option><option>2026-07-02</option><option value="today">今天</option></select></label>
+<p><small>切换条件会清空当前对话。日期只改变查询时钟，调标通知需先在 M07 发布。</small></p>
+<details open><summary>检索与调用记录</summary><pre id="trace">尚无请求</pre></details>
+</aside></div></main></body></html>
